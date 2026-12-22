@@ -1,0 +1,1 @@
+int count_even_elenents(int* array, int size);
