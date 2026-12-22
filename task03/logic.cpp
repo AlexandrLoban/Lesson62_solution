@@ -2,7 +2,7 @@
 
 bool recursion(int n, int s) {
 	//base case
-	if (n < 10 and n == s) {
+	if (n < 10) {
 		return n == s;
 	}
 
@@ -12,7 +12,7 @@ bool recursion(int n, int s) {
 }
 
 bool equal(int n, int s) {
-	if (n < 1 or s < 1) {
+	if (n < 0 or s < 0) {
 		return false;
 	}
 
