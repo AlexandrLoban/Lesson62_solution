@@ -9,7 +9,8 @@ int main() {
 	cout << "Input number: ";
 	cin >> number;
 
-	cout << count_digit(number) << endl;
+	cout <<"count result: "<<  count_digit(number) << endl;
+	cout << "sum result: " << sum_number_digits(number) << endl;
 
 	return 0;
 }

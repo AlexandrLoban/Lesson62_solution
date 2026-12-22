@@ -13,3 +13,18 @@ int count_digit(int num) {
 
 	return recursion(num);
 }
+
+int sum(int number) {
+	if (number < 10) {
+		return number;
+	}
+
+	return sum(number / 10) + number % 10;
+}
+
+int sum_number_digits(int number) {
+	number = (number  < 0 ? -number : number);
+
+
+	return sum(number);
+}

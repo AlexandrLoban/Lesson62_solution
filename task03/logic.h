@@ -1,0 +1,1 @@
+bool equal(int n, int s);
